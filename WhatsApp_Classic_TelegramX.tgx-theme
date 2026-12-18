@@ -1,0 +1,35 @@
+!
+name: "WhatsApp Classic"
+wallpaper: "MoZbIC_RKFEfCwAAt_qAH0hxOk4"
+@
+parentTheme: 1
+wallpaperUsageId: 2
+bubbles: 1
+bubbleCorner: 12
+bubbleCornerMerged: 4
+#
+headerBackground, passcode, notification, notificationPlayer, headerBarCallActive, profileSectionActive: #075E54
+headerText, headerIcon, headerTabActive, headerTabActiveText, badgeText, circleButtonActiveIcon, circleButtonRegularIcon, circleButtonNewChatIcon, circleButtonNewGroupIcon, circleButtonNewChannelIcon, circleButtonNewSecretIcon, circleButtonThemeIcon, bubbleIn_background, filling, drawer: #FFFFFF
+headerTabInactiveText, headerPlaceholder: #FFFFFFB8
+chatSendButton, messageAuthor, bubbleOut_messageAuthor, inlineText, inlineIcon, bubbleOut_inlineText, bubbleOut_inlineIcon, inlineOutline, bubbleOut_inlineOutline, notificationLink, online, chatListAction, chatListVerify, iconActive, checkActive, controlActive, inputActive, progress, bubbleIn_progress, sliderActive, seekDone, togglerActive, profileSectionActiveContent, unreadText, messageVerticalLine, bubbleOut_chatVerticalLine, fillingPositive, bubbleIn_fillingPositive, bubbleOut_fillingPositive, bubbleIn_fillingPositive_overlay, bubbleOut_fillingPositive_overlay, messageCorrectFilling, messageCorrectChosenFilling, bubbleOut_chatCorrectFilling, bubbleOut_chatCorrectChosenFilling, waveformActive, bubbleOut_waveformActive, playerButtonActive, file, bubbleOut_file, textNeutral, snackbarUpdate, messageSwipeBackground, headerBadge, avatarSavedMessages, avatarSavedMessages_big, avatarReplies, avatarReplies_big, avatarArchive: #128C7E
+badge, circleButtonRegular, circleButtonActive, circleButtonNewChat, circleButtonNewGroup, circleButtonNewChannel, circleButtonNewSecret, circleButtonTheme, circleButtonPositive, textSecure: #25D366
+textLink, bubbleIn_textLink, bubbleOut_textLink, iv_textLink, iv_textMarkedLink, tooltip_textLink: #027EB5
+ticks, ticksRead, bubbleOut_ticks, bubbleOut_ticksRead: #009DE2
+chatBackground: #EFEAE2
+bubbleOut_background: #DCF8C6
+bubbleOut_outline: #C5E3B0
+bubbleOut_time, bubbleOut_progress, bubbleOut_separator, bubbleIn_time, textLight, background_textLight, icon: #54656F
+text, bubbleIn_text, bubbleOut_text, drawerText, background_text: #111B21
+background, unread: #F0F2F5
+separator, chatSeparator, bubble_chatSeparator: #E9EDEF
+togglerActiveBackground: #A5D6A7
+waveformInactive, bubbleOut_waveformInactive, textSelectionHighlight, seekReady: #C8E6C9
+bubble_messageSelection, bubble_messageSelectionNoWallpaper: #128C7E33
+messageSelection: #128C7E18
+textLinkPressHighlight, bubbleIn_textLinkPressHighlight, bubbleOut_textLinkPressHighlight, iv_textLinkPressHighlight, iv_textMarkedLinkPressHighlight, tooltip_textLinkPressHighlight: #027EB538
+bubbleOut_fillingActive, textSearchQueryHighlight: #128C7E26
+codeBlockBackground, bubbleIn_codeBlockBackground: #0000000F
+bubbleOut_codeBlockBackground: #075E541A
+bubbleOut_codeBlockLine: #075E54
+codeBlockRipple, bubbleIn_codeBlockRipple: #0000001E
+bubbleOut_codeBlockRipple: #075E5430
